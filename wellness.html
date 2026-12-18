@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wellness — Herbal Hot Stone Bath, Spa &amp; Yoga · Highland Glamping</title>
+  <meta name="description" content="Bhutan's traditional herbal open-roof hot stone bath, steam bath, forest and river bathing, spa, yoga and meditation at Highland Glamping, Paro.">
+  <script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='dark')t='light';document.documentElement.setAttribute('data-theme',t)})();</script>
+  <link rel="icon" href="img/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600&family=Karla:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-wellness">
+
+<!-- ================= HEADER ================= -->
+<header class="header" id="header">
+  <div class="header__inner">
+    <div class="header__left">
+      <a class="weather" href="https://www.google.com/maps?q=Highland+Glamping+Paro+Bhutan" target="_blank" rel="noopener" title="Open Highland Glamping in Google Maps"><span>Paro</span> <svg id="wxIcon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M2 12h2.5M19.5 12H22M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg> <strong id="wxTemp" hidden></strong></a>
+    </div>
+
+    <nav class="nav" aria-label="Main">
+      <ul class="nav__list nav__list--left">
+        <li data-nav="home"><a href="index.html">Home</a></li>
+        <li data-nav="bhutan"><a href="bhutan.html">Bhutan</a></li>
+        <li class="has-sub" data-nav="glamping"><a href="dome-resort.html">Glamping</a>
+          <ul class="sub">
+            <li><a href="dome-resort.html">Glamping Overview</a></li>
+            <li><a href="rooms.html">Rooms</a></li>
+            <li><a href="activities.html">Activities</a></li>
+            <li><a href="restaurant.html">Restaurant</a></li>
+            <li><a href="bar.html">Bar</a></li>
+            <li><a href="camping.html">Camping Experiences</a></li>
+            <li><a href="camping-request.html">Book Camping</a></li>
+          </ul>
+        </li>
+        <li class="is-current" data-nav="wellness"><a href="wellness.html">Wellness</a></li>
+      </ul>
+
+      <a href="index.html" class="logo notranslate" translate="no"><img src="img/logo.webp" alt="Highland Glamping" width="248" height="201"></a>
+
+      <ul class="nav__list nav__list--right">
+        <li class="has-sub" data-nav="about"><a href="about.html">About</a>
+          <ul class="sub">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="location.html">Location &amp; Getting Here</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </li>
+        <li data-nav="blog"><a href="blog.html">Blog</a></li>
+        <li data-nav="contact"><a href="contact.html">Contact</a></li>
+        <li data-nav="book"><a href="book.html">Book a Stay</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__right">
+      <div class="lang notranslate" translate="no">
+        <button class="lang__btn" type="button" aria-haspopup="true" aria-label="Choose language"><span id="langCurrent">EN</span> <svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg></button>
+        <ul class="lang__list">
+          <li><button type="button" data-lang="en" lang="en">English</button></li>
+          <li><button type="button" data-lang="de" lang="de">Deutsch</button></li>
+          <li><button type="button" data-lang="fr" lang="fr">Français</button></li>
+          <li><button type="button" data-lang="ja" lang="ja">日本語</button></li>
+          <li><button type="button" data-lang="zh-CN" lang="zh-CN">中文 (简体)</button></li>
+        </ul>
+      </div>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="bhutan.html">Bhutan</a></li>
+    <li><a href="dome-resort.html">Glamping</a></li>
+    <li><a href="rooms.html">Rooms</a></li>
+    <li><a href="activities.html">Activities</a></li>
+    <li><a href="restaurant.html">Restaurant</a></li>
+    <li><a href="bar.html">Bar</a></li>
+    <li><a href="camping.html">Camping</a></li>
+    <li><a href="camping-request.html">Book Camping</a></li>
+    <li><a href="wellness.html">Wellness</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="location.html">Location &amp; Getting Here</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="book.html">Book a Stay</a></li>
+  </ul>
+  <div class="mobile-lang notranslate" translate="no"><button type="button" data-lang="en" lang="en">EN</button><button type="button" data-lang="de" lang="de">DE</button><button type="button" data-lang="fr" lang="fr">FR</button><button type="button" data-lang="ja" lang="ja">JA</button><button type="button" data-lang="zh-CN" lang="zh-CN">中文</button></div>
+</div>
+<main>
+<section class="page-title" style="--img:url('https://www.highlandbhutan.com/photos/wellness/herbal-hot-stone-bath-night-open-roof.jpg')">
+  <div class="page-title__inner">
+    <span class="eyebrow">Glamping · Wellness</span>
+    <h1>Herbal Open Roof Hot Stone Bath</h1>
+    <p>Designed for guests who want to settle deeply — not just pass through.</p>
+    
+  </div>
+</section>
+
+<section class="section">
+  <div class="split reveal">
+    <div class="split__media"><a href="https://www.highlandbhutan.com/photos/wellness/herbal-hot-stone-bath-wooden-tub.jpg" data-lightbox="stone" data-caption="River stones, heated in fire"><img src="https://www.highlandbhutan.com/photos/wellness/herbal-hot-stone-bath-wooden-tub.jpg" alt="Herbal hot stone bath in a wooden tub with heated river stones"></a></div>
+    <div class="split__body">
+      <span class="eyebrow">Open Air</span>
+      <h2>Herbal Open Roof Hot Stone Bath</h2>
+      <div class="prose"><p>Bhutan's traditional hot stone bath, enjoyed under an open roof. Natural river stones are heated and placed in flowing water, infused with local herbal remedies used in Bhutanese medicine. Soak beneath the stars as the warmth releases tension slowly — grounding, calm, and deeply restorative.</p></div>
+      <div class="btn-row"><a href="book.html" class="btn btn--outline">Book a Stay</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--flush">
+  <div class="container narrow reveal">
+    <span class="eyebrow">Wellness</span>
+    <h2>Quiet, Unhurried Wellness</h2>
+    <p>Designed to help the body rest and the mind settle, deep in the pine forest of Paro.</p>
+    
+  </div>
+  <div class="container mt-60">
+  <div class="menu-cols reveal"><div class="menu-col"><div class="menu-item"><div class="menu-item__head"><h4>Herbal Open Roof Hot Stone Bath</h4><span>01</span></div><small>Open Air</small><p>Bhutan's traditional hot stone bath, enjoyed under an open roof. Natural river stones are heated and placed in flowing water, infused with local herbal remedies used in Bhutanese medicine.</p></div>
+<div class="menu-item"><div class="menu-item__head"><h4>Steam Bath</h4><span>02</span></div><small>Wellness</small><p>A gentle, cleansing steam experience that complements the hot stone bath — ideal for easing the body after a day of travel, walking, or slow exploration.</p></div>
+<div class="menu-item"><div class="menu-item__head"><h4>Forest &amp; Nature Bathing</h4><span>03</span></div><small>Shinrin-yoku</small><p>Slow, mindful walks through the surrounding pine forest, practiced in the spirit of forest bathing. No destination, no pace to keep — just the quiet company of trees, birdsong, and mountain air.</p></div>
+<div class="menu-item"><div class="menu-item__head"><h4>River Bathing</h4><span>04</span></div><small>Riverfront</small><p>The Paro river runs beside the resort — a place to bathe, sit, or simply let the sound of moving water settle the mind. A quiet, restorative ritual unique to Kepdinkha.</p></div></div>
+<div class="menu-col"><div class="menu-item"><div class="menu-item__head"><h4>Spa</h4><span>05</span></div><small>Treatments</small><p>Quiet treatments designed to help the body and mind settle. Ideal after travel, long walks, or days spent outdoors. Each session is unhurried and adapted gently to your comfort.</p></div>
+<div class="menu-item"><div class="menu-item__head"><h4>Yoga &amp; Meditation</h4><span>06</span></div><small>Riverfront Deck</small><p>A dedicated riverfront yoga and meditation deck, and an indoor hall for sessions, retreats, and mindfulness workshops — surrounded by the sound of the river and the stillness of the pine forest.</p></div>
+<div class="menu-item"><div class="menu-item__head"><h4>Simple Outdoor Gym</h4><span>07</span></div><small>Movement</small><p>A small, open-air setup for light, uncomplicated movement. Designed for stretching, basic workouts, and maintaining routine — nothing intense. Fresh air, natural light, and no pressure to perform.</p></div></div></div>
+  </div>
+</section>
+
+<section class="section section--flush">
+  <div class="photo-row reveal">
+<figure><a href="https://www.highlandbhutan.com/photos/wellness/herbal-hot-stone-bath-wooden-tub.jpg" data-lightbox="wellness" data-caption="Herbal Open Roof Hot Stone Bath"><img src="https://www.highlandbhutan.com/photos/wellness/herbal-hot-stone-bath-wooden-tub.jpg" alt="Herbal hot stone bath in a wooden tub" loading="lazy"></a><figcaption>Herbal Open Roof Hot Stone Bath</figcaption></figure>
+<figure><a href="https://www.highlandbhutan.com/photos/wellness/herbal-hot-stone-bath-night-open-roof.jpg" data-lightbox="wellness" data-caption="Under the night sky"><img src="https://www.highlandbhutan.com/photos/wellness/herbal-hot-stone-bath-night-open-roof.jpg" alt="Herbal hot stone bath under an open roof at night" loading="lazy"></a><figcaption>Under the night sky</figcaption></figure>
+<figure><a href="https://www.highlandbhutan.com/photos/wellness/open-roof-rain-shower-night-sky.jpg" data-lightbox="wellness" data-caption="Open-roof rain shower"><img src="https://www.highlandbhutan.com/photos/wellness/open-roof-rain-shower-night-sky.jpg" alt="Open-roof rain shower under the night sky" loading="lazy"></a><figcaption>Open-roof rain shower</figcaption></figure>
+</div>
+</section>
+
+<section class="section section--cream">
+  <div class="intro2 reveal">
+    <div><span class="eyebrow" style="text-align:right">The Highland way</span><h2>Wellness Without Pressure</h2></div>
+    <div class="prose">
+      <p>We do not offer a full spa menu with 40 treatments and a booking schedule. What we offer is simpler and, we think, more valuable: the time and space to properly rest.</p>
+      <p>The Bhutanese Hot Stone Bath is not a tourist attraction. It is a living tradition — one that people in this valley have used for generations to restore the body. Experiencing it here, in the open air, with the sound of the river nearby, is something guests consistently tell us they remember long after their other activities.</p>
+    </div>
+  </div>
+  <div class="container mt-60">
+    <div class="stats reveal">
+      <div class="stat"><strong>7</strong><span>Wellness experiences</span></div>
+      <div class="stat"><strong>Open air</strong><span>Hot Stone Bath setting</span></div>
+      <div class="stat"><strong>Daily</strong><span>Availability</span></div>
+      <div class="stat"><strong>Private</strong><span>All sessions</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="cta reveal" style="--img:url('https://www.highlandbhutan.com/photos/wellness/herbal-hot-stone-bath-wooden-tub.jpg')">
+    <h2>Book Your Dome and Let the Rest Settle.</h2>
+    <div class="btn-row btn-row--center"><a href="book.html" class="btn btn--fill">Book a Stay</a><a href="dome-resort.html" class="btn btn--light">Back to Glamping</a></div>
+  </div>
+</section>
+</main>
+
+<!-- ================= NEWSLETTER ================= -->
+<section class="newsletter">
+  <form class="newsletter__inner" id="newsForm">
+    <svg class="newsletter__icon" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 16l16-11 16 11v20H4z"/><path d="M4 16l16 11 16-11"/><path d="M10 20V10h20v10M14 14h12M14 18h8"/></svg>
+    <h2>Thinking about Bhutan?</h2>
+    <select name="visit" aria-label="When are you planning to visit?" required>
+      <option value="" disabled selected>When are you planning to visit?</option>
+      <option value="1 year">Within 1 year</option>
+      <option value="2 years">Within 2 years</option>
+      <option value="3 years">Within 3 years</option>
+    </select>
+    <input type="email" placeholder="Email address" aria-label="Email address" required>
+    <button type="submit" class="btn btn--outline">Keep Me Posted</button>
+  </form>
+  <p class="newsletter__msg" id="newsMsg" role="status"></p>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer" id="contact">
+  <div class="footer__grid">
+    <div class="footer__col">
+      <h4>Contact</h4>
+      <p>Highland Glamping Luxury Riverfront Dome Tent Resort<br>Paro, Bhutan<br>P: <a href="tel:+97577733323">+975 77733323</a><br>E: <a href="mailto:contact@highlandbhutan.com">contact@highlandbhutan.com</a></p>
+      <a href="location.html" class="more">Show on Map <span>+</span></a>
+    </div>
+    <div class="footer__col">
+      <h4>Our Offices in India</h4>
+      <p>Guwahati · Rahul<br><a href="tel:+919864039300">+91 98640 39300</a><br><a href="mailto:highlandglampingindiasaleskmj@gmail.com">highlandglampingindiasaleskmj@gmail.com</a></p>
+      <p>Delhi · Pawan<br><a href="tel:+919810660348">+91 98106 60348</a><br><a href="mailto:highlandglamping.delhi.india@gmail.com">highlandglamping.delhi.india@gmail.com</a></p>
+    </div>
+    <div class="footer__col">
+      <h4>Get Social</h4>
+      <div class="socials">
+        <a href="https://instagram.com/highland.glamping" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></a>
+        <a href="https://m.me/highlandglamping" target="_blank" rel="noopener" aria-label="Messenger"><svg viewBox="0 0 24 24"><path d="M12 3C7 3 3 6.7 3 11.3c0 2.6 1.3 4.9 3.3 6.4V21l3-1.7c.9.3 1.8.4 2.7.4 5 0 9-3.7 9-8.3S17 3 12 3z"/><path d="M7 14l3.5-3.5 2.5 2 4-4"/></svg></a>
+        <a href="https://wa.me/97577733323" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 20l1.2-4A8.5 8.5 0 1 1 8 19z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .8a4.8 4.8 0 0 1-2.7-2.7l.8-1-1-2z"/></svg></a>
+        <a href="https://www.tripadvisor.com/Hotel_Review-g321541-d34054320-Reviews-Highland_Glamping_Luxury_Riverfront_Dome_Tent_Resort-Paro_Paro_District.html" target="_blank" rel="noopener" aria-label="Tripadvisor"><svg viewBox="0 0 24 24"><circle cx="7" cy="13" r="3.5"/><circle cx="17" cy="13" r="3.5"/><path d="M3 9h18M12 9l-1.5-2.5h3z"/></svg></a>
+      </div>
+      <div class="findus">
+        <span class="findus__label">Also find us on</span>
+        <ul class="findus__list">
+          <li><a href="https://www.booking.com/hotel/bt/highland-glamping-luxury-dome-tent.en-gb.html" target="_blank" rel="noopener"><span class="findus__badge findus__badge--booking">B.</span>Booking.com</a></li>
+          <li><a href="https://www.tripadvisor.com/Hotel_Review-g321541-d34054320-Reviews-Highland_Glamping_Luxury_Riverfront_Dome_Tent_Resort-Paro_Paro_District.html" target="_blank" rel="noopener"><span class="findus__badge findus__badge--ta">TA</span>Tripadvisor</a></li>
+          <li><a href="https://www.agoda.com/en-in/highland-glamping-luxury-dome-tent-h82575585/hotel/paro-bt.html" target="_blank" rel="noopener"><span class="findus__badge findus__badge--agoda">a</span>Agoda</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <nav class="footer__links" aria-label="Footer"><a href="privacy-policy.html">Privacy Policy</a> · <a href="terms.html">Terms &amp; Conditions</a> · <a href="cancellation-policy.html">Cancellation Policy</a></nav>
+  <div class="footer__bottom">
+    <p class="footer__copy">© <span id="year"></span> Highland Glamping. All rights reserved. · Website designed &amp; developed by <a href="https://abit.bt" target="_blank" rel="noopener">aBit Private Limited</a>.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top"><svg viewBox="0 0 14 10"><path d="M1 9l6-7 6 7"/></svg></button>
+<script src="js/main.js"></script>
+</body>
+</html>

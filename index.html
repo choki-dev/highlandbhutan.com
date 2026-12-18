@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bhutan Travel — Culture, Nature &amp; the Paro Valley · Highland Glamping</title>
+  <meta name="description" content="Highland Glamping is a private dome resort in the highlands of Paro, Bhutan — Riverfront Domes, Hilltop Domes at Zachakha and custom camping experiences.">
+  <script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='dark')t='light';document.documentElement.setAttribute('data-theme',t)})();</script>
+  <link rel="icon" href="img/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600&family=Karla:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-home">
+
+<!-- ================= HEADER ================= -->
+<header class="header" id="header">
+  <div class="header__inner">
+    <div class="header__left">
+      <a class="weather" href="https://www.google.com/maps?q=Highland+Glamping+Paro+Bhutan" target="_blank" rel="noopener" title="Open Highland Glamping in Google Maps"><span>Paro</span> <svg id="wxIcon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M2 12h2.5M19.5 12H22M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg> <strong id="wxTemp" hidden></strong></a>
+    </div>
+
+    <nav class="nav" aria-label="Main">
+      <ul class="nav__list nav__list--left">
+        <li class="is-current" data-nav="home"><a href="index.html">Home</a></li>
+        <li data-nav="bhutan"><a href="bhutan.html">Bhutan</a></li>
+        <li class="has-sub" data-nav="glamping"><a href="dome-resort.html">Glamping</a>
+          <ul class="sub">
+            <li><a href="dome-resort.html">Glamping Overview</a></li>
+            <li><a href="rooms.html">Rooms</a></li>
+            <li><a href="activities.html">Activities</a></li>
+            <li><a href="restaurant.html">Restaurant</a></li>
+            <li><a href="bar.html">Bar</a></li>
+            <li><a href="camping.html">Camping Experiences</a></li>
+            <li><a href="camping-request.html">Book Camping</a></li>
+          </ul>
+        </li>
+        <li data-nav="wellness"><a href="wellness.html">Wellness</a></li>
+      </ul>
+
+      <a href="index.html" class="logo notranslate" translate="no"><img src="img/logo.webp" alt="Highland Glamping" width="248" height="201"></a>
+
+      <ul class="nav__list nav__list--right">
+        <li class="has-sub" data-nav="about"><a href="about.html">About</a>
+          <ul class="sub">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="location.html">Location &amp; Getting Here</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </li>
+        <li data-nav="blog"><a href="blog.html">Blog</a></li>
+        <li data-nav="contact"><a href="contact.html">Contact</a></li>
+        <li data-nav="book"><a href="book.html">Book a Stay</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__right">
+      <div class="lang notranslate" translate="no">
+        <button class="lang__btn" type="button" aria-haspopup="true" aria-label="Choose language"><span id="langCurrent">EN</span> <svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg></button>
+        <ul class="lang__list">
+          <li><button type="button" data-lang="en" lang="en">English</button></li>
+          <li><button type="button" data-lang="de" lang="de">Deutsch</button></li>
+          <li><button type="button" data-lang="fr" lang="fr">Français</button></li>
+          <li><button type="button" data-lang="ja" lang="ja">日本語</button></li>
+          <li><button type="button" data-lang="zh-CN" lang="zh-CN">中文 (简体)</button></li>
+        </ul>
+      </div>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="bhutan.html">Bhutan</a></li>
+    <li><a href="dome-resort.html">Glamping</a></li>
+    <li><a href="rooms.html">Rooms</a></li>
+    <li><a href="activities.html">Activities</a></li>
+    <li><a href="restaurant.html">Restaurant</a></li>
+    <li><a href="bar.html">Bar</a></li>
+    <li><a href="camping.html">Camping</a></li>
+    <li><a href="camping-request.html">Book Camping</a></li>
+    <li><a href="wellness.html">Wellness</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="location.html">Location &amp; Getting Here</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="book.html">Book a Stay</a></li>
+  </ul>
+  <div class="mobile-lang notranslate" translate="no"><button type="button" data-lang="en" lang="en">EN</button><button type="button" data-lang="de" lang="de">DE</button><button type="button" data-lang="fr" lang="fr">FR</button><button type="button" data-lang="ja" lang="ja">JA</button><button type="button" data-lang="zh-CN" lang="zh-CN">中文</button></div>
+</div>
+<main>
+<!-- ================= HERO ================= -->
+<section class="hero" id="hero">
+  <div class="hero__frame">
+    <div class="hero__slide is-active" style="--img:url('https://www.highlandbhutan.com/photos/resort/riverfront-domes.jpg')">
+      <div class="hero__content">
+        <span class="hero__pre">Paro · Kingdom of Bhutan</span>
+        <h1>Bhutan,<br>At Its Own Pace</h1>
+        <a href="#intro" class="btn btn--fill">Explore Bhutan</a>
+      </div>
+    </div>
+    <div class="hero__slide" style="--img:url('https://www.highlandbhutan.com/photos/hilltop/hilltop-domes-ridge-prayer-flags.jpg')">
+      <div class="hero__content">
+        <span class="hero__pre">Bhutan's First · Permanent</span>
+        <h2 class="h1">A Quiet Place to<br>Stay in Bhutan</h2>
+        <a href="#stays" class="btn btn--fill">Discover Highland Glamping</a>
+      </div>
+    </div>
+    <div class="hero__slide" style="--img:url('https://www.highlandbhutan.com/photos/camping/camping-bhutan-river-valley-rice-terraces-mist.jpg')">
+      <div class="hero__content">
+        <span class="hero__pre">Custom Camping · Temporary</span>
+        <h2 class="h1">Go Beyond<br>the Usual</h2>
+        <a href="camping.html" class="btn btn--fill">Explore Custom Camping</a>
+      </div>
+    </div>
+    <button class="arrow arrow--light hero__prev" aria-label="Previous slide"><svg viewBox="0 0 16 34"><path d="M15 1L1 17l14 16"/></svg></button>
+    <button class="arrow arrow--light hero__next" aria-label="Next slide"><svg viewBox="0 0 16 34"><path d="M1 1l14 16L1 33"/></svg></button>
+  </div>
+
+  <!-- Booking bar -->
+  <form class="booking" id="bookingForm" data-dates data-to-booking action="book.html">
+    <label class="booking__field">
+      <span class="label">Check-in</span>
+      <input type="date" id="checkIn" data-checkin required>
+    </label>
+    <label class="booking__field">
+      <span class="label">Check-out</span>
+      <input type="date" id="checkOut" data-checkout required>
+    </label>
+    <label class="booking__field">
+      <span class="label">Dome</span>
+      <select id="rooms" name="dome">
+        <option value="deluxe-dome">Deluxe Dome</option>
+        <option value="superior-deluxe-dome">Superior Deluxe Dome</option>
+        <option value="hilltop-exclusive">Hilltop Exclusive</option>
+        <option value="custom-camping">Custom Camping</option>
+      </select>
+    </label>
+    <div class="booking__field booking__field--guests">
+      <span class="label">Guests</span>
+      <button type="button" class="guests__toggle" id="guestsToggle" aria-expanded="false"><span id="guestsSummary">2 Adults</span></button>
+      <div class="guests__panel" id="guestsPanel">
+        <div class="stepper" data-key="adults" data-min="1" data-max="20">
+          <span>Adults</span>
+          <div class="stepper__ctrl"><button type="button" data-act="-" aria-label="Fewer adults">−</button><output>2</output><button type="button" data-act="+" aria-label="More adults">+</button></div>
+        </div>
+        <div class="stepper" data-key="children" data-min="0" data-max="20">
+          <span>Children <small>2–12 years old</small></span>
+          <div class="stepper__ctrl"><button type="button" data-act="-" aria-label="Fewer children">−</button><output>0</output><button type="button" data-act="+" aria-label="More children">+</button></div>
+        </div>
+        <div class="stepper" data-key="infants" data-min="0" data-max="20">
+          <span>Infants <small>0–2 years old</small></span>
+          <div class="stepper__ctrl"><button type="button" data-act="-" aria-label="Fewer infants">−</button><output>0</output><button type="button" data-act="+" aria-label="More infants">+</button></div>
+        </div>
+        <button type="button" class="btn btn--outline guests__done" id="guestsDone">Done</button>
+      </div>
+    </div>
+    <div class="booking__field booking__field--submit">
+      <button type="submit" class="btn btn--fill">Book a Stay</button>
+    </div>
+  </form>
+</section>
+
+<!-- ================= INTRO ================= -->
+<section class="intro" id="intro">
+  <div class="container narrow reveal">
+    <h2>A Kingdom That Feels Different</h2>
+    <p>High in the Himalayas, Bhutan is a country where ancient traditions remain part of everyday life. Known locally as Drukyul, the Land of the Thunder Dragon, it is shaped by Buddhist heritage, distinctive architecture, close-knit communities, and a deep respect for nature. Bhutan is not simply somewhere to see. It is somewhere to experience slowly.</p>
+  </div>
+</section>
+
+<!-- ================= ROOMS SLIDER ================= -->
+<section class="rooms" id="stays">
+  <div class="rooms__wrap">
+    <button class="arrow rooms__prev" aria-label="Previous rooms"><svg viewBox="0 0 16 34"><path d="M15 1L1 17l14 16"/></svg></button>
+    <div class="rooms__viewport">
+      <div class="rooms__track" id="roomsTrack">
+        <article class="room">
+          <a href="deluxe-dome.html" class="room__img"><img src="https://www.highlandbhutan.com/photos/domes/deluxe-dome-king-bed-lounge-chairs.jpg" alt="Deluxe Dome with king bed and lounge chairs" loading="lazy"></a>
+          <div class="room__body">
+            <div class="room__head"><h3><a href="deluxe-dome.html">Deluxe Dome</a></h3><span class="room__price"><small>area</small> 41m²</span></div>
+            <div class="room__meta"><span class="chip-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Riverfront · Kepdinkha</span><span class="chip-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.3"/><path d="M15.6 14.3A4.8 4.8 0 0 1 21 19"/></svg>2 adults</span><span class="chip-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18V6M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="1.7"/></svg>+1 extra bed</span></div>
+            <p>Riverfront, mountain views and a serene pine forest. Best for couples, small groups, and travellers seeking a serene riverfront stay.</p>
+            <a href="book.html?dome=deluxe-dome" class="more">Check Availability <span>+</span></a>
+          </div>
+        </article>
+        <article class="room">
+          <a href="superior-deluxe-dome.html" class="room__img"><img src="https://www.highlandbhutan.com/photos/domes/superior-deluxe-dome-interior-lounge.jpg" alt="Superior Deluxe Dome interior" loading="lazy"></a>
+          <div class="room__body">
+            <div class="room__head"><h3><a href="superior-deluxe-dome.html">Superior Deluxe</a></h3><span class="room__price"><small>area</small> 51m²</span></div>
+            <div class="room__meta"><span class="chip-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Riverfront · Kepdinkha</span><span class="chip-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.3"/><path d="M15.6 14.3A4.8 4.8 0 0 1 21 19"/></svg>2 adults</span><span class="chip-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18V6M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="1.7"/></svg>+1 extra bed</span></div>
+            <p>The extra room to spread out. Best for couples seeking extra space, longer stays, and quiet riverfront mornings.</p>
+            <a href="book.html?dome=superior-deluxe-dome" class="more">Check Availability <span>+</span></a>
+          </div>
+        </article>
+        <article class="room">
+          <a href="hilltop-exclusive.html" class="room__img"><img src="https://www.highlandbhutan.com/photos/domes/hilltop-deluxe-dome-interior-valley-view.jpg" alt="Hilltop Exclusive Dome with valley view" loading="lazy"></a>
+          <div class="room__body">
+            <div class="room__head"><h3><a href="hilltop-exclusive.html">Hilltop Exclusive</a></h3><span class="room__price"><small>area</small> 51m²</span></div>
+            <div class="room__meta"><span class="chip-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Hilltop · Zachakha</span><span class="chip-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19h18M4.5 19a7.5 7.5 0 0 1 15 0M10 19v-3a2 2 0 0 1 4 0v3M7 12.5h10M12 11.5V19"/></svg>2 domes</span><span class="chip-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.3"/><path d="M15.6 14.3A4.8 4.8 0 0 1 21 19"/></svg>2 adults</span></div>
+            <p>Panoramic, secluded and elevated — views of Paro Dzong, Ta Dzong and aircraft landing in the valley. Ideal for honeymooners.</p>
+            <a href="book.html?dome=hilltop-exclusive" class="more">Check Availability <span>+</span></a>
+          </div>
+        </article>
+        <article class="room">
+          <a href="camping.html" class="room__img"><img src="https://www.highlandbhutan.com/photos/camping/camping-tent-interior-bed-mountain-sunset.jpg" alt="Camping tent with a made bed at sunset" loading="lazy"></a>
+          <div class="room__body">
+            <div class="room__head"><h3><a href="camping.html">Custom Camping</a></h3><span class="room__price"><small>setup</small> Tailored</span></div>
+            <div class="room__meta"><span class="chip-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20h20M4 20 12 5l8 15M12 20l-3-6h6l-3 6"/></svg>Temporary</span><span class="chip-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>Away from the usual routes</span></div>
+            <p>Comfortable temporary tents, full setup and pack-down, on-site support, and arrangements tailored around you.</p>
+            <a href="camping-request.html" class="more">Book Camping <span>+</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+    <button class="arrow rooms__next" aria-label="Next rooms"><svg viewBox="0 0 16 34"><path d="M1 1l14 16L1 33"/></svg></button>
+  </div>
+</section>
+
+<!-- ================= FULL JOURNEY (image + box) ================= -->
+<section class="rules">
+  <div class="container">
+    <div class="rules__img reveal" style="--img:url('https://www.highlandbhutan.com/photos/resort/riverfront-domes-blue-hour-lit-pathway.jpg')">
+      <div class="rules__box">
+        <h3>We Take Care of the Details</h3>
+        <p>From accommodation and transportation to permits, visas, activities and dining, our team can help coordinate your journey across Bhutan. You choose how you want to experience the country. We take care of the rest.</p>
+        <a href="contact.html" class="more">Plan Your Bhutan Journey <span>+</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AMENITIES ================= -->
+<section class="amenities" id="amenities">
+  <div class="container narrow reveal">
+    <h2>Designed for Privacy, Comfort &amp; Quiet</h2>
+    <p>Every dome at Highland Glamping has been thoughtfully positioned to give guests their own sense of space and privacy — the part of glamping in Bhutan that most people assume they have to give up.</p>
+  </div>
+  <ul class="icons reveal">
+    <li><svg viewBox="0 0 50 50"><path d="M25 44c-8 0-13-5-13-12 0-8 7-11 8-20 5 4 6 8 5 12 2-1 4-3 4-6 5 5 9 9 9 15 0 6-5 11-13 11z"/><path d="M25 44c-3 0-5-2-5-5 0-3 3-5 4-9 3 3 6 5 6 9 0 3-2 5-5 5z"/></svg><span>Heated Domes</span></li>
+    <li><svg viewBox="0 0 50 50"><path d="M6 28h38v4a8 8 0 0 1-8 8H14a8 8 0 0 1-8-8zM12 28V10a4 4 0 0 1 8 0v2M16 12h8M18 16v2M22 16v2M20 19v2M14 40l-2 4M36 40l2 4"/></svg><span>Bath &amp; Shower</span></li>
+    <li><svg viewBox="0 0 50 50"><path d="M5 30h40v3a9 9 0 0 1-9 9H14a9 9 0 0 1-9-9z"/><ellipse cx="17" cy="26" rx="5" ry="3"/><ellipse cx="29" cy="25" rx="6" ry="4"/><path d="M16 8c-2 3 2 5 0 8M25 6c-2 3 2 5 0 8M34 8c-2 3 2 5 0 8"/></svg><span>Hot Stone Bath</span></li>
+    <li><svg viewBox="0 0 50 50"><path d="M8 36h34M12 36a13 13 0 0 1 26 0M6 40h38M25 23v-4M22 19h6"/><path d="M17 31a8 8 0 0 1 5-5"/></svg><span>Restaurant</span></li>
+    <li><svg viewBox="0 0 50 50"><path d="M25 34c-6 0-9-4-9-8 0-6 5-8 6-14 4 3 4 6 3 9 2-1 3-2 3-4 4 3 6 6 6 9 0 4-3 8-9 8z"/><path d="M8 42l34-6M8 36l34 6"/></svg><span>Bonfire</span></li>
+    <li><svg viewBox="0 0 50 50"><path d="M3 40l14-22 8 12 6-8 16 18z"/><path d="M13 24l4 3 4-3M35 6v10M35 6l8 3-8 3"/></svg><span>Mountain Views</span></li>
+  </ul>
+</section>
+
+<!-- ================= CENTER GALLERY ================= -->
+<section class="gallery">
+  <div class="gallery__viewport">
+    <div class="gallery__track" id="galleryTrack">
+      <div class="gallery__item" data-caption="Your own terrace"><img src="https://www.highlandbhutan.com/photos/resort/riverfront-dome-stone-terrace-parasol.jpg" alt="Private stone terrace outside a riverfront glamping dome" loading="lazy"></div>
+      <div class="gallery__item" data-caption="Hot stone bath, open to the sky"><img src="https://www.highlandbhutan.com/photos/wellness/herbal-hot-stone-bath-night-open-roof.jpg" alt="Herbal open roof hot stone bath at night" loading="lazy"></div>
+      <div class="gallery__item" data-caption="Dinner beside the river"><img src="https://www.highlandbhutan.com/photos/restaurant/riverfront-dining-table-setting-domes.jpg" alt="Riverfront dining table beside the domes at dusk" loading="lazy"></div>
+      <div class="gallery__item" data-caption="The valley, from above"><img src="https://www.highlandbhutan.com/photos/hilltop/hilltop-terrace-table-paro-valley-view.jpg" alt="Hilltop terrace table overlooking the Paro valley" loading="lazy"></div>
+      <div class="gallery__item" data-caption="Evenings by the fire"><img src="https://www.highlandbhutan.com/photos/resort/riverfront-bonfire-evening-guests-domes.jpg" alt="Guests around an evening bonfire beside the domes" loading="lazy"></div>
+      <div class="gallery__item" data-caption="Inside a dome"><img src="https://www.highlandbhutan.com/photos/domes/superior-deluxe-dome-king-bed.jpg" alt="King bed inside a Superior Deluxe dome" loading="lazy"></div>
+    </div>
+  </div>
+  <div class="gallery__caption">
+    <button class="arrow gallery__prev" aria-label="Previous image"><svg viewBox="0 0 16 34"><path d="M15 1L1 17l14 16"/></svg></button>
+    <div class="gallery__text">
+      <h3>A Glimpse of Highland Glamping</h3>
+      <p id="galleryCaption">Hot stone bath, open to the sky</p>
+    </div>
+    <button class="arrow gallery__next" aria-label="Next image"><svg viewBox="0 0 16 34"><path d="M1 1l14 16L1 33"/></svg></button>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCING BHUTAN ================= -->
+<section class="offers">
+  <div class="container narrow reveal">
+    <h2>Come Curious. Leave Connected.</h2>
+    <p>You begin to understand Bhutan not through a definition, but through the rhythm of life here — the quieter mornings, the importance of community, the respect for nature, and the space to simply be. Bhutan rewards those who take their time.</p>
+  </div>
+  <ul class="icons icons--ways reveal">
+    <li><svg viewBox="0 0 50 50" aria-hidden="true"><path d="M25 4v5M22 9h6M11 18l14-8 14 8M15 18v5M35 18v5M8 26l17-6 17 6M12 26v16h26V26M6 42h38M21 42v-9h8v9M16 30h3M31 30h3"/></svg><span>Spend a morning visiting a monastery</span></li>
+    <li><svg viewBox="0 0 50 50" aria-hidden="true"><path d="M6 27h38a19 17 0 0 1-38 0zM17 44h16M18 21c-2-3 2-5 0-8M25 21c-2-3 2-5 0-8M32 21c-2-3 2-5 0-8M36 23l9-15M40 24l7-13"/></svg><span>Share a meal prepared with local ingredients</span></li>
+    <li><svg viewBox="0 0 50 50" aria-hidden="true"><path d="M17 5c15 7 15 33 0 40M17 5v40M6 25h36M37 20l5 5-5 5M6 25l-3-4M6 25l-3 4M10 25l-3-4M10 25l-3 4"/></svg><span>Try archery, Bhutan’s national sport</span></li>
+    <li><svg viewBox="0 0 50 50" aria-hidden="true"><path d="M4 42h42M8 42V28l9-7 9 7v14M6 29l11-9 11 9M14 42v-7h6v7M26 42V22l9-7 9 7v20M31 26h3M37 26h3M31 32h3M37 32h3M35 15V6l6 2-6 2"/></svg><span>Walk through a village</span></li>
+    <li><svg viewBox="0 0 50 50" aria-hidden="true"><path d="M7 26h36l-3 16H10zM9 33h32M14 42l-1 4M36 42l1 4M20 26a5 3 0 0 1 10 0M18 20c-2-3 2-5 0-8M25 18c-2-3 2-5 0-8M32 20c-2-3 2-5 0-8"/></svg><span>Take a hot stone bath</span></li>
+    <li><svg viewBox="0 0 50 50" aria-hidden="true"><path d="M4 16c4-3 7-3 10 0s7 3 10 0 7-3 10 0 7 3 10 0M4 26c4-3 7-3 10 0s7 3 10 0 7-3 10 0 7 3 10 0M4 36c4-3 7-3 10 0s7 3 10 0 7-3 10 0 7 3 10 0"/></svg><span>Follow the river</span></li>
+    <li><svg viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="11" r="4"/><path d="M25 16v11M25 19c-6 2-9 7-10 11M25 19c6 2 9 7 10 11M11 35c7-5 21-5 28 0M13 35c5 4 19 4 24 0M4 44h42M2 30l6-8 4 5M48 30l-6-8-4 5"/></svg><span>Sit quietly and watch the mountains</span></li>
+  </ul>
+  <p class="ways-note reveal"><span class="ways-note__text">There is no single way to experience Bhutan. <span class="ways-note__sub">Your journey should feel like your own.</span></span></p>
+</section>
+
+<!-- ================= DISCOVER BHUTAN ================= -->
+<section class="blog" id="journal">
+  <div class="container blog__grid">
+    <article class="post reveal">
+      <a href="activities.html" class="post__img"><img src="https://www.highlandbhutan.com/photos/culture/bhutanese-cultural-dance-performance.jpg" alt="Masked Bhutanese cultural dance in traditional dress" loading="lazy"></a>
+      <a href="activities.html" class="post__date">Culture &amp; Heritage</a>
+      <h3><a href="activities.html">A Culture Still Lived</a></h3>
+      <p>Bhutan's heritage can be found everywhere — from its monasteries and dzongs to its architecture, festivals, crafts, music, archery, and daily rituals.</p>
+      <a href="activities.html" class="more">Discover Bhutan's Culture <span>+</span></a>
+    </article>
+    <article class="post reveal">
+      <a href="location.html" class="post__img"><img src="https://www.highlandbhutan.com/photos/camping/camping-bhutan-river-valley-rice-terraces-mist.jpg" alt="Mist over a Bhutanese river valley with rice terraces" loading="lazy"></a>
+      <a href="location.html" class="post__date">Nature</a>
+      <h3><a href="location.html">Where the Landscape Sets the Pace</a></h3>
+      <p>More than 70% of the country is covered by forest. In Bhutan, nature is not simply a backdrop to the journey. It is part of the journey.</p>
+      <a href="location.html" class="more">Explore Bhutan's Landscapes <span>+</span></a>
+    </article>
+    <article class="post reveal">
+      <a href="location.html" class="post__img"><img src="https://www.highlandbhutan.com/photos/resort/Bhutan-taktsang.jpg" alt="Paro Taktsang, the Tiger's Nest monastery" loading="lazy"></a>
+      <a href="location.html" class="post__date">Paro</a>
+      <h3><a href="location.html">Begin in the Paro Valley</a></h3>
+      <p>Home to Paro Taktsang — Tiger's Nest — as well as Paro Dzong, traditional villages, ancient temples, and some of Bhutan's most memorable landscapes.</p>
+      <a href="location.html" class="more">Getting to Paro <span>+</span></a>
+    </article>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section class="testimonials">
+  <div class="container review-scores reveal">
+    <a class="score" href="https://maps.google.com/?cid=12863497443373167477" target="_blank" rel="noopener">
+      <svg class="brand-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3c-1.6 4.7-6.1 8-11.3 8-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2A11.9 11.9 0 0 1 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3a12 12 0 0 1-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>
+      <span class="score__text"><strong>4.7</strong> <span class="stars" role="img" aria-label="4.7 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="starPart"><stop offset="70%" stop-color="currentColor"/><stop offset="70%" stop-color="currentColor" stop-opacity=".25"/></linearGradient></defs><path fill="url(#starPart)" d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><small>80 reviews on Google</small></span>
+    </a>
+    <a class="score" href="https://www.tripadvisor.com/Hotel_Review-g321541-d34054320-Reviews-Highland_Glamping_Luxury_Riverfront_Dome_Tent_Resort-Paro_Paro_District.html" target="_blank" rel="noopener">
+      <svg class="brand-logo" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#34E0A1"/><path d="M8.5 20.5C13 15.5 18.3 13 24 13s11 2.5 15.5 7.5" fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="round"/><circle cx="16.3" cy="26.5" r="7.2" fill="#fff" stroke="#000" stroke-width="2.6"/><circle cx="31.7" cy="26.5" r="7.2" fill="#fff" stroke="#000" stroke-width="2.6"/><circle cx="16.3" cy="26.5" r="3" fill="#000"/><circle cx="31.7" cy="26.5" r="3" fill="#000"/><path d="M21.6 32.2 24 36l2.4-3.8z" fill="#000"/></svg>
+      <span class="score__text"><strong>5.0</strong> <span class="stars" role="img" aria-label="5.0 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><small>Rated on Tripadvisor</small></span>
+    </a>
+  </div>
+  <div class="container rslider reveal">
+    <button class="rslider__arrow rslider__prev" type="button" aria-label="Previous reviews" hidden><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div class="rslider__viewport">
+      <div class="rslider__track">
+        <article class="rcard">
+          <header class="rcard__head">
+            <span class="rcard__avatar rcard__avatar--photo"><img src="img/reviews/kristin.webp" alt="Kristin B." width="44" height="44" loading="lazy"></span>
+            <span class="rcard__who"><strong>Kristin B.</strong><small>Google review</small></span>
+            <a class="rcard__src" href="https://maps.google.com/?cid=12863497443373167477" target="_blank" rel="noopener" aria-label="Read this review on Google"><svg class="brand-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3c-1.6 4.7-6.1 8-11.3 8-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2A11.9 11.9 0 0 1 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3a12 12 0 0 1-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></a>
+          </header>
+          <div class="rcard__rating"><span class="rcard__stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></span><svg class="rcard__verified" viewBox="0 0 24 24" role="img" aria-label="Verified review"><path d="M12 1.5l2.6 1.9 3.2-.1 1 3.1 2.6 1.9-1 3.1 1 3.1-2.6 1.9-1 3.1-3.2-.1L12 22.5l-2.6-1.9-3.2.1-1-3.1-2.6-1.9 1-3.1-1-3.1 2.6-1.9 1-3.1 3.2.1z"/><path class="tick" d="M8 12.3l2.6 2.6L16.2 9.4"/></svg></div>
+          <p class="rcard__text">We had a wonderful stay at Highland glamping and wished we could have stayed a little bit longer. Clean, warm, cosy glamping tent with a modern bathroom with bath and seperate shower. The tents near the river have a beautiful view with private terrace. The manager and his staff were really lovely. We'll be back.</p>
+          <button class="rcard__more" type="button" aria-expanded="false">Read more</button>
+        </article>
+        <article class="rcard">
+          <header class="rcard__head">
+            <span class="rcard__avatar">NW</span>
+            <span class="rcard__who"><strong>Namgyal W.</strong><small>Thimphu · Tripadvisor review</small></span>
+            <a class="rcard__src" href="https://www.tripadvisor.com/Hotel_Review-g321541-d34054320-Reviews-Highland_Glamping_Luxury_Riverfront_Dome_Tent_Resort-Paro_Paro_District.html" target="_blank" rel="noopener" aria-label="Read this review on Tripadvisor"><svg class="brand-logo" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#34E0A1"/><path d="M8.5 20.5C13 15.5 18.3 13 24 13s11 2.5 15.5 7.5" fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="round"/><circle cx="16.3" cy="26.5" r="7.2" fill="#fff" stroke="#000" stroke-width="2.6"/><circle cx="31.7" cy="26.5" r="7.2" fill="#fff" stroke="#000" stroke-width="2.6"/><circle cx="16.3" cy="26.5" r="3" fill="#000"/><circle cx="31.7" cy="26.5" r="3" fill="#000"/><path d="M21.6 32.2 24 36l2.4-3.8z" fill="#000"/></svg></a>
+          </header>
+          <div class="rcard__rating"><span class="rcard__stars rcard__stars--ta" role="img" aria-label="5 out of 5"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="6"/></svg></span><svg class="rcard__verified" viewBox="0 0 24 24" role="img" aria-label="Verified review"><path d="M12 1.5l2.6 1.9 3.2-.1 1 3.1 2.6 1.9-1 3.1 1 3.1-2.6 1.9-1 3.1-3.2-.1L12 22.5l-2.6-1.9-3.2.1-1-3.1-2.6-1.9 1-3.1-1-3.1 2.6-1.9 1-3.1 3.2.1z"/><path class="tick" d="M8 12.3l2.6 2.6L16.2 9.4"/></svg></div>
+          <p class="rcard__text">The place was great, good service great hospitality food was excellent luxury tents with clean rooms. All together the ambience was excellent and I recommend to everyone visiting paro Bhutan</p>
+          <button class="rcard__more" type="button" aria-expanded="false">Read more</button>
+        </article>
+        <article class="rcard">
+          <header class="rcard__head">
+            <span class="rcard__avatar">DD</span>
+            <span class="rcard__who"><strong>Dawa D.</strong><small>Google review</small></span>
+            <a class="rcard__src" href="https://maps.google.com/?cid=12863497443373167477" target="_blank" rel="noopener" aria-label="Read this review on Google"><svg class="brand-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3c-1.6 4.7-6.1 8-11.3 8-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2A11.9 11.9 0 0 1 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3a12 12 0 0 1-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></a>
+          </header>
+          <div class="rcard__rating"><span class="rcard__stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></span><svg class="rcard__verified" viewBox="0 0 24 24" role="img" aria-label="Verified review"><path d="M12 1.5l2.6 1.9 3.2-.1 1 3.1 2.6 1.9-1 3.1 1 3.1-2.6 1.9-1 3.1-3.2-.1L12 22.5l-2.6-1.9-3.2.1-1-3.1-2.6-1.9 1-3.1-1-3.1 2.6-1.9 1-3.1 3.2.1z"/><path class="tick" d="M8 12.3l2.6 2.6L16.2 9.4"/></svg></div>
+          <p class="rcard__text">Great stay with excellent personalized service! The open-roof herbal hot-stone bath was relaxing and unique. Beautiful, peaceful, and convenient, truly a wonderful place to unwind. Highly recommended!</p>
+          <button class="rcard__more" type="button" aria-expanded="false">Read more</button>
+        </article>
+      </div>
+    </div>
+    <button class="rslider__arrow rslider__next" type="button" aria-label="Next reviews" hidden><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+</section>
+</main>
+
+<!-- ================= NEWSLETTER ================= -->
+<section class="newsletter">
+  <form class="newsletter__inner" id="newsForm">
+    <svg class="newsletter__icon" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 16l16-11 16 11v20H4z"/><path d="M4 16l16 11 16-11"/><path d="M10 20V10h20v10M14 14h12M14 18h8"/></svg>
+    <h2>Thinking about Bhutan?</h2>
+    <select name="visit" aria-label="When are you planning to visit?" required>
+      <option value="" disabled selected>When are you planning to visit?</option>
+      <option value="1 year">Within 1 year</option>
+      <option value="2 years">Within 2 years</option>
+      <option value="3 years">Within 3 years</option>
+    </select>
+    <input type="email" placeholder="Email address" aria-label="Email address" required>
+    <button type="submit" class="btn btn--outline">Keep Me Posted</button>
+  </form>
+  <p class="newsletter__msg" id="newsMsg" role="status"></p>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer" id="contact">
+  <div class="footer__grid">
+    <div class="footer__col">
+      <h4>Contact</h4>
+      <p>Highland Glamping Luxury Riverfront Dome Tent Resort<br>Paro, Bhutan<br>P: <a href="tel:+97577733323">+975 77733323</a><br>E: <a href="mailto:contact@highlandbhutan.com">contact@highlandbhutan.com</a></p>
+      <a href="location.html" class="more">Show on Map <span>+</span></a>
+    </div>
+    <div class="footer__col">
+      <h4>Our Offices in India</h4>
+      <p>Guwahati · Rahul<br><a href="tel:+919864039300">+91 98640 39300</a><br><a href="mailto:highlandglampingindiasaleskmj@gmail.com">highlandglampingindiasaleskmj@gmail.com</a></p>
+      <p>Delhi · Pawan<br><a href="tel:+919810660348">+91 98106 60348</a><br><a href="mailto:highlandglamping.delhi.india@gmail.com">highlandglamping.delhi.india@gmail.com</a></p>
+    </div>
+    <div class="footer__col">
+      <h4>Get Social</h4>
+      <div class="socials">
+        <a href="https://instagram.com/highland.glamping" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></a>
+        <a href="https://m.me/highlandglamping" target="_blank" rel="noopener" aria-label="Messenger"><svg viewBox="0 0 24 24"><path d="M12 3C7 3 3 6.7 3 11.3c0 2.6 1.3 4.9 3.3 6.4V21l3-1.7c.9.3 1.8.4 2.7.4 5 0 9-3.7 9-8.3S17 3 12 3z"/><path d="M7 14l3.5-3.5 2.5 2 4-4"/></svg></a>
+        <a href="https://wa.me/97577733323" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 20l1.2-4A8.5 8.5 0 1 1 8 19z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .8a4.8 4.8 0 0 1-2.7-2.7l.8-1-1-2z"/></svg></a>
+        <a href="https://www.tripadvisor.com/Hotel_Review-g321541-d34054320-Reviews-Highland_Glamping_Luxury_Riverfront_Dome_Tent_Resort-Paro_Paro_District.html" target="_blank" rel="noopener" aria-label="Tripadvisor"><svg viewBox="0 0 24 24"><circle cx="7" cy="13" r="3.5"/><circle cx="17" cy="13" r="3.5"/><path d="M3 9h18M12 9l-1.5-2.5h3z"/></svg></a>
+      </div>
+      <div class="findus">
+        <span class="findus__label">Also find us on</span>
+        <ul class="findus__list">
+          <li><a href="https://www.booking.com/hotel/bt/highland-glamping-luxury-dome-tent.en-gb.html" target="_blank" rel="noopener"><span class="findus__badge findus__badge--booking">B.</span>Booking.com</a></li>
+          <li><a href="https://www.tripadvisor.com/Hotel_Review-g321541-d34054320-Reviews-Highland_Glamping_Luxury_Riverfront_Dome_Tent_Resort-Paro_Paro_District.html" target="_blank" rel="noopener"><span class="findus__badge findus__badge--ta">TA</span>Tripadvisor</a></li>
+          <li><a href="https://www.agoda.com/en-in/highland-glamping-luxury-dome-tent-h82575585/hotel/paro-bt.html" target="_blank" rel="noopener"><span class="findus__badge findus__badge--agoda">a</span>Agoda</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <nav class="footer__links" aria-label="Footer"><a href="privacy-policy.html">Privacy Policy</a> · <a href="terms.html">Terms &amp; Conditions</a> · <a href="cancellation-policy.html">Cancellation Policy</a></nav>
+  <div class="footer__bottom">
+    <p class="footer__copy">© <span id="year"></span> Highland Glamping. All rights reserved. · Website designed &amp; developed by <a href="https://abit.bt" target="_blank" rel="noopener">aBit Private Limited</a>.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top"><svg viewBox="0 0 14 10"><path d="M1 9l6-7 6 7"/></svg></button>
+<script src="js/main.js"></script>
+</body>
+</html>

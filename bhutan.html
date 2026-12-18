@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Bhutan — The Land of the Thunder Dragon · Highland Glamping</title>
+  <meta name="description" content="New to Bhutan? A short, simple introduction to the Himalayan kingdom — where it is, Gross National Happiness, nature, culture and what to know before you visit.">
+  <script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='dark')t='light';document.documentElement.setAttribute('data-theme',t)})();</script>
+  <link rel="icon" href="img/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600&family=Karla:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-bhutan">
+
+<!-- ================= HEADER ================= -->
+<header class="header" id="header">
+  <div class="header__inner">
+    <div class="header__left">
+      <a class="weather" href="https://www.google.com/maps?q=Highland+Glamping+Paro+Bhutan" target="_blank" rel="noopener" title="Open Highland Glamping in Google Maps"><span>Paro</span> <svg id="wxIcon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M2 12h2.5M19.5 12H22M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg> <strong id="wxTemp" hidden></strong></a>
+    </div>
+
+    <nav class="nav" aria-label="Main">
+      <ul class="nav__list nav__list--left">
+        <li data-nav="home"><a href="index.html">Home</a></li>
+        <li class="is-current" data-nav="bhutan"><a href="bhutan.html">Bhutan</a></li>
+        <li class="has-sub" data-nav="glamping"><a href="dome-resort.html">Glamping</a>
+          <ul class="sub">
+            <li><a href="dome-resort.html">Glamping Overview</a></li>
+            <li><a href="rooms.html">Rooms</a></li>
+            <li><a href="activities.html">Activities</a></li>
+            <li><a href="restaurant.html">Restaurant</a></li>
+            <li><a href="bar.html">Bar</a></li>
+            <li><a href="camping.html">Camping Experiences</a></li>
+            <li><a href="camping-request.html">Book Camping</a></li>
+          </ul>
+        </li>
+        <li data-nav="wellness"><a href="wellness.html">Wellness</a></li>
+      </ul>
+
+      <a href="index.html" class="logo notranslate" translate="no"><img src="img/logo.webp" alt="Highland Glamping" width="248" height="201"></a>
+
+      <ul class="nav__list nav__list--right">
+        <li class="has-sub" data-nav="about"><a href="about.html">About</a>
+          <ul class="sub">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="location.html">Location &amp; Getting Here</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </li>
+        <li data-nav="blog"><a href="blog.html">Blog</a></li>
+        <li data-nav="contact"><a href="contact.html">Contact</a></li>
+        <li data-nav="book"><a href="book.html">Book a Stay</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__right">
+      <div class="lang notranslate" translate="no">
+        <button class="lang__btn" type="button" aria-haspopup="true" aria-label="Choose language"><span id="langCurrent">EN</span> <svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg></button>
+        <ul class="lang__list">
+          <li><button type="button" data-lang="en" lang="en">English</button></li>
+          <li><button type="button" data-lang="de" lang="de">Deutsch</button></li>
+          <li><button type="button" data-lang="fr" lang="fr">Français</button></li>
+          <li><button type="button" data-lang="ja" lang="ja">日本語</button></li>
+          <li><button type="button" data-lang="zh-CN" lang="zh-CN">中文 (简体)</button></li>
+        </ul>
+      </div>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="bhutan.html">Bhutan</a></li>
+    <li><a href="dome-resort.html">Glamping</a></li>
+    <li><a href="rooms.html">Rooms</a></li>
+    <li><a href="activities.html">Activities</a></li>
+    <li><a href="restaurant.html">Restaurant</a></li>
+    <li><a href="bar.html">Bar</a></li>
+    <li><a href="camping.html">Camping</a></li>
+    <li><a href="camping-request.html">Book Camping</a></li>
+    <li><a href="wellness.html">Wellness</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="location.html">Location &amp; Getting Here</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="book.html">Book a Stay</a></li>
+  </ul>
+  <div class="mobile-lang notranslate" translate="no"><button type="button" data-lang="en" lang="en">EN</button><button type="button" data-lang="de" lang="de">DE</button><button type="button" data-lang="fr" lang="fr">FR</button><button type="button" data-lang="ja" lang="ja">JA</button><button type="button" data-lang="zh-CN" lang="zh-CN">中文</button></div>
+</div>
+<main>
+<section class="page-title page-title--tall" style="--img:url('https://www.highlandbhutan.com/photos/resort/Bhutan-taktsang.jpg')">
+  <div class="page-title__inner">
+    <span class="eyebrow">New to Bhutan?</span>
+    <h1>The Land of the Thunder Dragon</h1>
+    <p>A small Himalayan kingdom that measures progress in happiness, protects its forests by law, and still lives by its traditions.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow reveal">
+    <span class="eyebrow">Bhutan in a minute</span>
+    <h2>A Small Kingdom With a Big Idea</h2>
+    <p>Bhutan sits high in the Eastern Himalayas, between India and China. For centuries it stayed quietly apart from the world — and when it did open up, it chose its own path: slow, careful growth that puts people, culture and nature first. Locals call their country <em>Druk Yul</em>, the Land of the Thunder Dragon.</p>
+  </div>
+  <div class="container mt-60">
+    <div class="stats reveal">
+      <div class="stat"><strong>~70%</strong><span>Covered in forest</span></div>
+      <div class="stat"><strong>7,570 m</strong><span>Highest peak</span></div>
+      <div class="stat"><strong>~780K</strong><span>People</span></div>
+      <div class="stat"><strong>1</strong><span>International airport</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--cream">
+  <div class="container narrow reveal">
+    <span class="eyebrow">At a glance</span>
+    <h2>Quick Facts</h2>
+  </div>
+  <div class="container mt-60">
+    <div class="facts reveal">
+      <div class="fact"><span>Where</span><strong>Eastern Himalayas, between India &amp; China</strong></div>
+      <div class="fact"><span>Capital</span><strong>Thimphu</strong></div>
+      <div class="fact"><span>Gateway</span><strong>Paro International Airport</strong></div>
+      <div class="fact"><span>Language</span><strong>Dzongkha · English widely spoken</strong></div>
+      <div class="fact"><span>Currency</span><strong>Ngultrum (Nu.) · pegged to the Indian Rupee</strong></div>
+      <div class="fact"><span>Faith</span><strong>Vajrayana Buddhism</strong></div>
+      <div class="fact"><span>Time zone</span><strong>Bhutan Time, UTC +6</strong></div>
+      <div class="fact"><span>Government</span><strong>Constitutional monarchy</strong></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="split reveal">
+    <div class="split__media"><img src="https://www.highlandbhutan.com/photos/hilltop/hilltop-domes-prayer-flags-valley.jpg" alt="Prayer flags above the Paro valley" loading="lazy"></div>
+    <div class="split__body">
+      <span class="eyebrow">A different measure of success</span>
+      <h2>Gross National Happiness</h2>
+      <div class="prose">
+        <p>Most countries measure progress by how much they produce. Bhutan asks a different question: are its people living well? Gross National Happiness weighs health, education, culture, community and the environment alongside the economy.</p>
+        <p>You feel it as a visitor — in the unhurried pace, the care for heritage, and the way tourism is kept small and meaningful rather than crowded.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--flush">
+  <div class="split split--rev reveal">
+    <div class="split__media"><img src="https://www.highlandbhutan.com/photos/camping/camping-bhutan-river-valley-rice-terraces-mist.jpg" alt="Misty river valley and rice terraces in Bhutan" loading="lazy"></div>
+    <div class="split__body">
+      <span class="eyebrow">Nature first</span>
+      <h2>Forests Protected by Law</h2>
+      <div class="prose">
+        <p>Bhutan’s constitution requires at least 60% of the country to remain forested — and today it is closer to 70%. It is one of the very few carbon-negative countries in the world, absorbing more carbon than it emits.</p>
+        <p>From subtropical valleys to snow peaks above 7,000 metres, the land shifts dramatically in a short distance. Many Himalayan peaks are left unclimbed out of respect for the mountain deities.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--flush">
+  <div class="split reveal">
+    <div class="split__media"><img src="https://www.highlandbhutan.com/photos/culture/bhutanese-cultural-dance-performance.jpg" alt="Traditional Bhutanese cultural dance" loading="lazy"></div>
+    <div class="split__body">
+      <span class="eyebrow">Living traditions</span>
+      <h2>Culture You Can Still Touch</h2>
+      <div class="prose">
+        <p>Traditions here are part of daily life, not a show. People wear the national dress — the <em>gho</em> for men and the <em>kira</em> for women — to work and school. Great fortress-monasteries called <em>dzongs</em> still house both monks and government offices.</p>
+        <p>Colourful <em>tsechu</em> festivals fill courtyards with masked dances, archery is the national sport, and almost every meal features <em>ema datshi</em> — chillies in melted cheese.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--cream">
+  <div class="container narrow reveal">
+    <span class="eyebrow">Before you go</span>
+    <h2>Good to Know</h2>
+    <p>Bhutan welcomes visitors with a “high value, low impact” approach. A few things work differently here.</p>
+  </div>
+  <div class="container mt-60">
+    <div class="features reveal">
+      <div class="feature"><span class="feature__num">01</span><h4>Visa &amp; Tour Operator</h4><p>Most visitors need a visa arranged through a licensed Bhutanese tour operator. Indian, Bangladeshi and Maldivian nationals need only an entry permit.</p></div>
+      <div class="feature"><span class="feature__num">02</span><h4>Sustainable Development Fee</h4><p>A daily fee supports free healthcare, education and conservation. It is paid per person, per night, separate from your room rate.</p></div>
+      <div class="feature"><span class="feature__num">03</span><h4>Best Time to Visit</h4><p>Spring (March–May) and autumn (September–November) bring clear skies, mild days and the biggest festivals.</p></div>
+    </div>
+    <div class="btn-row btn-row--center"><a href="location.html" class="btn btn--outline">Visa, SDF &amp; Getting Here</a><a href="blog.html" class="btn btn--outline">Read the Blog</a></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="cta reveal" style="--img:url('https://www.highlandbhutan.com/photos/resort/riverfront-domes-misty-mountain-morning.jpg')">
+    <h2>Experience Bhutan Slowly, From the Paro Valley.</h2>
+    <div class="btn-row btn-row--center"><a href="dome-resort.html" class="btn btn--light">Explore Glamping</a><a href="book.html" class="btn btn--fill">Book a Stay</a></div>
+  </div>
+</section>
+</main>
+
+<!-- ================= NEWSLETTER ================= -->
+<section class="newsletter">
+  <form class="newsletter__inner" id="newsForm">
+    <svg class="newsletter__icon" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 16l16-11 16 11v20H4z"/><path d="M4 16l16 11 16-11"/><path d="M10 20V10h20v10M14 14h12M14 18h8"/></svg>
+    <h2>Thinking about Bhutan?</h2>
+    <select name="visit" aria-label="When are you planning to visit?" required>
+      <option value="" disabled selected>When are you planning to visit?</option>
+      <option value="1 year">Within 1 year</option>
+      <option value="2 years">Within 2 years</option>
+      <option value="3 years">Within 3 years</option>
+    </select>
+    <input type="email" placeholder="Email address" aria-label="Email address" required>
+    <button type="submit" class="btn btn--outline">Keep Me Posted</button>
+  </form>
+  <p class="newsletter__msg" id="newsMsg" role="status"></p>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer" id="contact">
+  <div class="footer__grid">
+    <div class="footer__col">
+      <h4>Contact</h4>
+      <p>Highland Glamping Luxury Riverfront Dome Tent Resort<br>Paro, Bhutan<br>P: <a href="tel:+97577733323">+975 77733323</a><br>E: <a href="mailto:contact@highlandbhutan.com">contact@highlandbhutan.com</a></p>
+      <a href="location.html" class="more">Show on Map <span>+</span></a>
+    </div>
+    <div class="footer__col">
+      <h4>Our Offices in India</h4>
+      <p>Guwahati · Rahul<br><a href="tel:+919864039300">+91 98640 39300</a><br><a href="mailto:highlandglampingindiasaleskmj@gmail.com">highlandglampingindiasaleskmj@gmail.com</a></p>
+      <p>Delhi · Pawan<br><a href="tel:+919810660348">+91 98106 60348</a><br><a href="mailto:highlandglamping.delhi.india@gmail.com">highlandglamping.delhi.india@gmail.com</a></p>
+    </div>
+    <div class="footer__col">
+      <h4>Get Social</h4>
+      <div class="socials">
+        <a href="https://instagram.com/highland.glamping" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></a>
+        <a href="https://m.me/highlandglamping" target="_blank" rel="noopener" aria-label="Messenger"><svg viewBox="0 0 24 24"><path d="M12 3C7 3 3 6.7 3 11.3c0 2.6 1.3 4.9 3.3 6.4V21l3-1.7c.9.3 1.8.4 2.7.4 5 0 9-3.7 9-8.3S17 3 12 3z"/><path d="M7 14l3.5-3.5 2.5 2 4-4"/></svg></a>
+        <a href="https://wa.me/97577733323" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 20l1.2-4A8.5 8.5 0 1 1 8 19z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .8a4.8 4.8 0 0 1-2.7-2.7l.8-1-1-2z"/></svg></a>
+        <a href="https://www.tripadvisor.com/Hotel_Review-g321541-d34054320-Reviews-Highland_Glamping_Luxury_Riverfront_Dome_Tent_Resort-Paro_Paro_District.html" target="_blank" rel="noopener" aria-label="Tripadvisor"><svg viewBox="0 0 24 24"><circle cx="7" cy="13" r="3.5"/><circle cx="17" cy="13" r="3.5"/><path d="M3 9h18M12 9l-1.5-2.5h3z"/></svg></a>
+      </div>
+      <div class="findus">
+        <span class="findus__label">Also find us on</span>
+        <ul class="findus__list">
+          <li><a href="https://www.booking.com/hotel/bt/highland-glamping-luxury-dome-tent.en-gb.html" target="_blank" rel="noopener"><span class="findus__badge findus__badge--booking">B.</span>Booking.com</a></li>
+          <li><a href="https://www.tripadvisor.com/Hotel_Review-g321541-d34054320-Reviews-Highland_Glamping_Luxury_Riverfront_Dome_Tent_Resort-Paro_Paro_District.html" target="_blank" rel="noopener"><span class="findus__badge findus__badge--ta">TA</span>Tripadvisor</a></li>
+          <li><a href="https://www.agoda.com/en-in/highland-glamping-luxury-dome-tent-h82575585/hotel/paro-bt.html" target="_blank" rel="noopener"><span class="findus__badge findus__badge--agoda">a</span>Agoda</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <nav class="footer__links" aria-label="Footer"><a href="privacy-policy.html">Privacy Policy</a> · <a href="terms.html">Terms &amp; Conditions</a> · <a href="cancellation-policy.html">Cancellation Policy</a></nav>
+  <div class="footer__bottom">
+    <p class="footer__copy">© <span id="year"></span> Highland Glamping. All rights reserved. · Website designed &amp; developed by <a href="https://abit.bt" target="_blank" rel="noopener">aBit Private Limited</a>.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top"><svg viewBox="0 0 14 10"><path d="M1 9l6-7 6 7"/></svg></button>
+<script src="js/main.js"></script>
+</body>
+</html>
